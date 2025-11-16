@@ -1,0 +1,13 @@
+import { defineConfig } from "@remix-run/dev";
+
+export default defineConfig({
+  future: {
+    v3_fetcherPersist: true,
+    v3_relativeSplatPath: true,
+    v3_throwAbortReason: true
+  },
+  ignoredRouteFiles: ["**/.*"],
+  serverBuildDirectory: "build/server",
+  appDirectory: "app",
+  cacheDirectory: ".cache/remix"
+});
